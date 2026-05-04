@@ -1,0 +1,112 @@
+[
+  {
+    "id": "prod_001",
+    "title": "Modern Ceramic Tile",
+    "description": "High-quality ceramic tile with glossy finish",
+    "category": "ceramic",
+    "price": 35.99,
+    "currency": "USD",
+    "dimensions": "60x60 cm",
+    "material": "Ceramic",
+    "inStock": true
+  },
+  {
+    "id": "prod_002",
+    "title": "Matte Porcelain Tile",
+    "description": "Durable porcelain tile with matte texture",
+    "category": "porcelain",
+    "price": 42.5,
+    "currency": "USD",
+    "dimensions": "80x80 cm",
+    "material": "Porcelain",
+    "inStock": true
+  },
+  {
+    "id": "prod_003",
+    "title": "Wood Finish Tile",
+    "description": "Wood-style tile for natural interior design",
+    "category": "wood-look",
+    "price": 38.0,
+    "currency": "USD",
+    "dimensions": "120x20 cm",
+    "material": "Ceramic",
+    "inStock": true
+  },
+  {
+    "id": "prod_004",
+    "title": "Marble Effect Tile",
+    "description": "Luxury marble design tile for premium spaces",
+    "category": "marble",
+    "price": 55.75,
+    "currency": "USD",
+    "dimensions": "60x120 cm",
+    "material": "Porcelain",
+    "inStock": false
+  },
+  {
+    "id": "prod_005",
+    "title": "Outdoor Stone Tile",
+    "description": "Rough surface tile perfect for outdoor use",
+    "category": "stone",
+    "price": 48.99,
+    "currency": "USD",
+    "dimensions": "50x50 cm",
+    "material": "Stone",
+    "inStock": true
+  },
+  {
+    "id": "prod_006",
+    "title": "Glossy Wall Tile",
+    "description": "Smooth glossy tile for walls and kitchens",
+    "category": "wall",
+    "price": 29.99,
+    "currency": "USD",
+    "dimensions": "30x60 cm",
+    "material": "Ceramic",
+    "inStock": true
+  },
+  {
+    "id": "prod_007",
+    "title": "Hexagon Designer Tile",
+    "description": "Unique hexagon shape for modern decor",
+    "category": "designer",
+    "price": 60.0,
+    "currency": "USD",
+    "dimensions": "25x25 cm",
+    "material": "Porcelain",
+    "inStock": false
+  },
+  {
+    "id": "prod_008",
+    "title": "Bathroom Anti-Slip Tile",
+    "description": "Safe anti-slip tile for bathrooms",
+    "category": "bathroom",
+    "price": 40.25,
+    "currency": "USD",
+    "dimensions": "40x40 cm",
+    "material": "Ceramic",
+    "inStock": true
+  },
+  {
+    "id": "prod_009",
+    "title": "Luxury Gold Pattern Tile",
+    "description": "Elegant gold pattern tile for premium look",
+    "category": "luxury",
+    "price": 75.99,
+    "currency": "USD",
+    "dimensions": "60x60 cm",
+    "material": "Porcelain",
+    "inStock": true
+  },
+  {
+    "id": "prod_010",
+    "title": "Minimal White Tile",
+    "description": "Clean and minimal white tile design",
+    "category": "minimal",
+    "price": 25.5,
+    "currency": "USD",
+    "dimensions": "50x50 cm",
+    "material": "Ceramic",
+    "inStock": true
+  }
+]
